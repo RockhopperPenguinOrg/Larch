@@ -1,7 +1,13 @@
 # Larch
 
-Larch turns your lecture slides and scripts into an interactive graph of concepts,
-with summaries and links to the exact places in your documents.
+Larch turns your lecture slides and scripts into an interactive concept graph: see how
+everything connects, look up any concept with a summary and links to its exact sources,
+and practise with flashcards in Learn mode.
+
+Larch follows a bring-your-own-key approach: you use your own API key or account and
+choose from several providers and models. We recommend DeepSeek, because it is tested
+the most, or Claude Haiku as an alternative. We advise against more expensive models
+such as Claude Opus and GPT Astra because of their high costs.
 
 ## Download
 
@@ -30,9 +36,7 @@ Then follow the steps for your system: [Windows](#windows) · [Mac](#mac) · [Li
 
 - An internet connection. You need no terminal and no other software.
 - Access to an AI, to create graphs. One of these is enough:
-  - an API key of DeepSeek, OpenAI, Anthropic, Google Gemini, xAI (Grok), Z.ai, Mistral
-    or MiniMax
-  - a MiniMax plan
+  - an API key of DeepSeek or Anthropic
   - a ChatGPT Plus or Pro account
   - an OpenRouter account with credit
 
